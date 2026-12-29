@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>原創虛構載具 3D 圖鑑 · 92 台</title>
+<title>載具 3D 圖鑑 · 98 台</title>
 <style>
 :root{--bg:#0d1117;--card:#161b22;--line:#263041;--fg:#e6edf3;--dim:#8b949e;--acc:#58a6ff}
 *{box-sizing:border-box}
@@ -29,6 +29,7 @@ main{max-width:1180px;margin:auto;padding:16px 20px 60px}
 .type{font-size:18px;font-weight:600;line-height:1.35}
 .model{font-size:13px;color:var(--dim);flex:1}
 .badge{align-self:flex-start;padding:3px 9px;border-radius:999px;background:#1f2a3a;color:#9cc3ff;font-size:12px}
+.b-特斯拉{background:#2a1f2a;color:#ff9ccf}
 .hide{display:none}
 .empty{color:var(--dim);padding:30px 0;text-align:center}
 footer{color:var(--dim);font-size:13px;padding:0 20px 40px;max-width:1180px;margin:auto;line-height:1.7}
@@ -36,12 +37,12 @@ footer{color:var(--dim);font-size:13px;padding:0 20px 40px;max-width:1180px;marg
 </head>
 <body>
 <header>
-  <h1>原創虛構載具 3D 圖鑑</h1>
-  <div class="sub">共 92 台，皆為原創虛構設定（非真實車廠）。點一台即載入該台 3D 互動圖鑑（單台約 0.8 MB），離線可用。</div>
+  <h1>載具 3D 圖鑑</h1>
+  <div class="sub">共 98 台：原創虛構載具 92 台 ＋ 特斯拉 6 台。點一台即載入該台 3D 互動圖鑑（單台約 0.8 MB），離線可用。</div>
 </header>
 <div class="tools"><div class="in">
-  <input type="search" id="q" placeholder="搜尋：類型／型號（例：郵輪、推土機、TR-8、消防）">
-  <div class="chips"><button class="chip on" data-c="全部">全部<span class="n">92</span></button><button class="chip" data-c="水上">水上<span class="n">15</span></button><button class="chip" data-c="空中與太空">空中與太空<span class="n">14</span></button><button class="chip" data-c="軌道">軌道<span class="n">7</span></button><button class="chip" data-c="工程機械">工程機械<span class="n">21</span></button><button class="chip" data-c="農林與雪地">農林與雪地<span class="n">10</span></button><button class="chip" data-c="一般與服務車輛">一般與服務車輛<span class="n">25</span></button></div>
+  <input type="search" id="q" placeholder="搜尋：類型／型號（例：郵輪、推土機、TR-8、Model S）">
+  <div class="chips"><button class="chip on" data-c="全部">全部<span class="n">98</span></button><button class="chip" data-c="特斯拉">特斯拉<span class="n">6</span></button><button class="chip" data-c="水上">水上<span class="n">15</span></button><button class="chip" data-c="空中與太空">空中與太空<span class="n">14</span></button><button class="chip" data-c="軌道">軌道<span class="n">7</span></button><button class="chip" data-c="工程機械">工程機械<span class="n">21</span></button><button class="chip" data-c="農林與雪地">農林與雪地<span class="n">10</span></button><button class="chip" data-c="一般與服務車輛">一般與服務車輛<span class="n">25</span></button></div>
 </div></div>
 <main>
   <p id="cnt"></p>
@@ -50,567 +51,603 @@ footer{color:var(--dim);font-size:13px;padding:0 20px 40px;max-width:1180px;marg
   <span class="top"><span class="no">001</span><span class="kb">882 KB</span></span>
   <span class="type">中置引擎超跑</span>
   <span class="model">AEROLUX AX-9</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/002_TR_8.html" data-cat="一般與服務車輛" data-k="平頭重型曳引車 tr-8 02_northforge_tr-8 tr-8 巨像 ｜ 平頭重型曳引車互動圖鑑">
   <span class="top"><span class="no">002</span><span class="kb">875 KB</span></span>
   <span class="type">平頭重型曳引車</span>
   <span class="model">TR-8</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/003_HARVEST_HX_35.html" data-cat="一般與服務車輛" data-k="3.5 噸平頭貨車 harvest hx-35 03_harvest_hx-35 harvest hx-35 ｜ 3.5 噸平頭貨車互動圖鑑">
   <span class="top"><span class="no">003</span><span class="kb">912 KB</span></span>
   <span class="type">3.5 噸平頭貨車</span>
   <span class="model">HARVEST HX-35</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/004_LUMIQ.html" data-cat="一般與服務車輛" data-k="電動速克達 lumiq 04_lumiq_s1 lumiq 光珀 s1 ｜ 電動速克達互動圖鑑">
   <span class="top"><span class="no">004</span><span class="kb">884 KB</span></span>
   <span class="type">電動速克達</span>
   <span class="model">LUMIQ</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/005_WILD_WL_125.html" data-cat="一般與服務車輛" data-k="復古輕檔車 wild wl-125 05_wild_wl-125 wild wl-125 ｜ 復古輕檔車互動圖鑑">
   <span class="top"><span class="no">005</span><span class="kb">824 KB</span></span>
   <span class="type">復古輕檔車</span>
   <span class="model">WILD WL-125</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/006_VELOX_F_07.html" data-cat="一般與服務車輛" data-k="方程式賽車 velox f-07 001_velox_f-07 velox f-07 ｜ 方程式賽車互動 3d 圖鑑">
   <span class="top"><span class="no">006</span><span class="kb">877 KB</span></span>
   <span class="type">方程式賽車</span>
   <span class="model">VELOX F-07</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/007_BLAZER_TF_11.html" data-cat="一般與服務車輛" data-k="top fuel 直線加速車 blazer tf-11 002_blazer_tf-11 blazer tf-11 ｜ top fuel 直線加速車 3d 圖鑑">
   <span class="top"><span class="no">007</span><span class="kb">807 KB</span></span>
   <span class="type">Top Fuel 直線加速車</span>
   <span class="model">BLAZER TF-11</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/008_KART_X_125.html" data-cat="一般與服務車輛" data-k="競技卡丁車 kart-x 125 003_kart-x_125 kart-x 125 ｜ 原創競技卡丁車 3d 圖鑑">
   <span class="top"><span class="no">008</span><span class="kb">1088 KB</span></span>
   <span class="type">競技卡丁車</span>
   <span class="model">KART-X 125</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/009_RALLYO_R5.html" data-cat="一般與服務車輛" data-k="拉力掀背 rallyo r5 004_rallyo_r5 rallyo r5 ｜ 拉力掀背互動 3d 圖鑑">
   <span class="top"><span class="no">009</span><span class="kb">882 KB</span></span>
   <span class="type">拉力掀背</span>
   <span class="model">RALLYO R5</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/010_DUNE_X_2_0.html" data-cat="農林與雪地" data-k="沙灘越野車 dune-x 2.0 006_dune-x_2.0 dune-x 2.0 ｜ 原創沙灘越野車互動圖鑑">
   <span class="top"><span class="no">010</span><span class="kb">878 KB</span></span>
   <span class="type">沙灘越野車</span>
   <span class="model">DUNE-X 2.0</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/011_NOMAD_750.html" data-cat="一般與服務車輛" data-k=" nomad 750 008_nomad_750 nomad 750 自走式露營車｜原創虛構 3d 互動圖鑑">
   <span class="top"><span class="no">011</span><span class="kb">888 KB</span></span>
   <span class="type"></span>
   <span class="model">NOMAD 750</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/012_TASTY_1.html" data-cat="一般與服務車輛" data-k="移動餐車 tasty-1 009_tasty-1 tasty-1 ｜ 移動餐車互動圖鑑（原創虛構）">
   <span class="top"><span class="no">012</span><span class="kb">902 KB</span></span>
   <span class="type">移動餐車</span>
   <span class="model">TASTY-1</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/013_CITYVIEW_D2.html" data-cat="一般與服務車輛" data-k="雙層觀光巴士 cityview d2 010_cityview_d2 cityview d2 ｜ 雙層觀光巴士互動圖鑑">
   <span class="top"><span class="no">013</span><span class="kb">896 KB</span></span>
   <span class="type">雙層觀光巴士</span>
   <span class="model">CITYVIEW D2</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/014_AEGIS_L75.html" data-cat="工程機械" data-k="雲梯消防車 aegis l75 012_aegis_l75 aegis l75 ｜ 雲梯消防車互動圖鑑">
   <span class="top"><span class="no">014</span><span class="kb">886 KB</span></span>
   <span class="type">雲梯消防車</span>
   <span class="model">AEGIS L75</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/015_MEDICARE_A2.html" data-cat="一般與服務車輛" data-k="廂型救護車 medicare a2 013_medicare_a2 medicare a2 ｜ 原創虛構廂型救護車 3d 圖鑑">
   <span class="top"><span class="no">015</span><span class="kb">888 KB</span></span>
   <span class="type">廂型救護車</span>
   <span class="model">MEDICARE A2</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/016_CLEANMAX_G8.html" data-cat="工程機械" data-k="後裝式垃圾壓縮車 cleanmax g8 014_cleanmax_g8 cleanmax g8 ｜ 後裝式垃圾壓縮車互動圖鑑">
   <span class="top"><span class="no">016</span><span class="kb">882 KB</span></span>
   <span class="type">後裝式垃圾壓縮車</span>
   <span class="model">CLEANMAX G8</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/017_MIXPRO_10.html" data-cat="工程機械" data-k="混凝土攪拌車 mixpro 10 015_mixpro_10 mixpro 10 ｜ 混凝土攪拌車互動圖鑑">
   <span class="top"><span class="no">017</span><span class="kb">815 KB</span></span>
   <span class="type">混凝土攪拌車</span>
   <span class="model">MIXPRO 10</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/018_FARMO_T_90.html" data-cat="農林與雪地" data-k="農用拖拉機 farmo t-90 016_farmo_t-90 farmo t-90 ｜ 農用拖拉機 3d 圖鑑">
   <span class="top"><span class="no">018</span><span class="kb">817 KB</span></span>
   <span class="type">農用拖拉機</span>
   <span class="model">FARMO T-90</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/019_LIFTEX_F25.html" data-cat="工程機械" data-k="平衡重式堆高機 liftex f25 017_liftex_f25 liftex f25 ｜ 平衡重式堆高機互動圖鑑">
   <span class="top"><span class="no">019</span><span class="kb">813 KB</span></span>
   <span class="type">平衡重式堆高機</span>
   <span class="model">LIFTEX F25</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/020_TUKO_T1.html" data-cat="一般與服務車輛" data-k="三輪嘟嘟車 tuko t1 018_tuko_t1 tuko t1 ｜ 原創三輪嘟嘟車互動 3d 圖鑑">
   <span class="top"><span class="no">020</span><span class="kb">808 KB</span></span>
   <span class="type">三輪嘟嘟車</span>
   <span class="model">TUKO T1</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/021_SKYDRIVE_X1.html" data-cat="空中與太空" data-k="可折翼飛行汽車 skydrive x1 019_skydrive_x1 skydrive x1 ｜ 可折翼飛行汽車互動圖鑑">
   <span class="top"><span class="no">021</span><span class="kb">882 KB</span></span>
   <span class="type">可折翼飛行汽車</span>
   <span class="model">SKYDRIVE X1</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/022_AMPHI_A6.html" data-cat="水上" data-k="水陸兩棲車 amphi a6 020_amphi_a6 amphi a6 ｜ 水陸兩棲車互動圖鑑">
   <span class="top"><span class="no">022</span><span class="kb">880 KB</span></span>
   <span class="type">水陸兩棲車</span>
   <span class="model">AMPHI A6</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/023_RIDGE_4.html" data-cat="一般與服務車輛" data-k="硬派越野吉普 ridge 4 05_ridge_4x4_越野吉普 ridge 4×4 ｜ 硬派越野吉普互動圖鑑">
   <span class="top"><span class="no">023</span><span class="kb">881 KB</span></span>
   <span class="type">硬派越野吉普</span>
   <span class="model">RIDGE 4</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/024_SCHOLAR_S1.html" data-cat="一般與服務車輛" data-k="經典長車頭校車 scholar s1 11_scholar_s1_校車 scholar s1 ｜ 經典長車頭校車 3d 圖鑑">
   <span class="top"><span class="no">024</span><span class="kb">821 KB</span></span>
   <span class="type">經典長車頭校車</span>
   <span class="model">SCHOLAR S1</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/025_AERION_W_900.html" data-cat="空中與太空" data-k="廣體客機 aerion w-900 001_民航客機_aerion_w-900 aerion w-900 ｜ 廣體客機互動圖鑑">
   <span class="top"><span class="no">025</span><span class="kb">893 KB</span></span>
   <span class="type">廣體客機</span>
   <span class="model">AERION W-900</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/026_IRONHORSE_4_6_2.html" data-cat="軌道" data-k="蒸汽機車與煤水車 ironhorse 4-6-2 002_蒸汽火車_ironhorse_4-6-2 ironhorse 4-6-2 ｜ 蒸汽機車與煤水車互動圖鑑">
   <span class="top"><span class="no">026</span><span class="kb">815 KB</span></span>
   <span class="type">蒸汽機車與煤水車</span>
   <span class="model">IRONHORSE 4-6-2</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/027_VELOCE_H_350.html" data-cat="軌道" data-k="高速電聯車 veloce h-350 003_高速列車_veloce_h-350 veloce h-350 ｜ 高速電聯車互動 3d 圖鑑">
   <span class="top"><span class="no">027</span><span class="kb">896 KB</span></span>
   <span class="type">高速電聯車</span>
   <span class="model">VELOCE H-350</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/028_OCEAN_TITAN_CT_200.html" data-cat="水上" data-k="貨櫃輪 ocean titan ct-200 004_貨櫃船_ocean_titan_ct-200 ocean titan ct-200 ｜ 貨櫃輪互動圖鑑">
   <span class="top"><span class="no">028</span><span class="kb">775 KB</span></span>
   <span class="type">貨櫃輪</span>
   <span class="model">OCEAN TITAN CT-200</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/029_ASTRA_LIFT_9.html" data-cat="空中與太空" data-k="多節運載火箭 astra lift-9 005_太空火箭_astra_lift-9 astra lift-9 ｜ 多節運載火箭互動圖鑑">
   <span class="top"><span class="no">029</span><span class="kb">820 KB</span></span>
   <span class="type">多節運載火箭</span>
   <span class="model">ASTRA LIFT-9</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/030_AEROFLY_R1.html" data-cat="一般與服務車輛" data-k="公路車 aerofly r1 006_腳踏車_aerofly_r1 aerofly r1 ｜ 原創公路車 3d 圖鑑">
   <span class="top"><span class="no">030</span><span class="kb">1261 KB</span></span>
   <span class="type">公路車</span>
   <span class="model">AEROFLY R1</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/031_METROCITY_B12.html" data-cat="一般與服務車輛" data-k="低底盤市區公車 metrocity b12 007_市區公車_metrocity_b12 metrocity b12 ｜ 低底盤市區公車互動 3d 圖鑑">
   <span class="top"><span class="no">031</span><span class="kb">771 KB</span></span>
   <span class="type">低底盤市區公車</span>
   <span class="model">METROCITY B12</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/032_HYDRANT_P_12.html" data-cat="工程機械" data-k="水箱消防車 hydrant p-12 008_水箱消防車_hydrant_p-12 hydrant p-12 ｜ 水箱消防車互動圖鑑">
   <span class="top"><span class="no">032</span><span class="kb">828 KB</span></span>
   <span class="type">水箱消防車</span>
   <span class="model">HYDRANT P-12</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/033_PATROL_S4.html" data-cat="一般與服務車輛" data-k="巡邏警車 patrol s4 009_警車_patrol_s4 patrol s4 ｜ 巡邏警車互動圖鑑">
   <span class="top"><span class="no">033</span><span class="kb">888 KB</span></span>
   <span class="type">巡邏警車</span>
   <span class="model">PATROL S4</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/034_LIFELINE_C3.html" data-cat="一般與服務車輛" data-k=" lifeline c3 010_加護型救護車_lifeline_c3_加護型救護車 lifeline c3 加護型救護車 ｜ 原創虛構 3d 圖鑑">
   <span class="top"><span class="no">034</span><span class="kb">814 KB</span></span>
   <span class="type"></span>
   <span class="model">LIFELINE C3</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/035_CABBY_T2.html" data-cat="一般與服務車輛" data-k=" cabby t2 011_計程車_cabby_t2_計程車 cabby t2 計程車｜原創虛構互動 3d 圖鑑">
   <span class="top"><span class="no">035</span><span class="kb">904 KB</span></span>
   <span class="type"></span>
   <span class="model">CABBY T2</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/036_SKYLARK_H2.html" data-cat="空中與太空" data-k="直升機 skylark h2 012_直升機_skylark_h2 skylark h2 ｜ 直升機互動圖鑑">
   <span class="top"><span class="no">036</span><span class="kb">815 KB</span></span>
   <span class="type">直升機</span>
   <span class="model">SKYLARK H2</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/037_ABYSS_R_3.html" data-cat="水上" data-k="研究潛水艇 abyss r-3 013_潛水艇_abyss_r-3 abyss r-3 ｜ 原創研究潛水艇互動圖鑑">
   <span class="top"><span class="no">037</span><span class="kb">811 KB</span></span>
   <span class="type">研究潛水艇</span>
   <span class="model">ABYSS R-3</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/038_ZEPHYR_B7.html" data-cat="空中與太空" data-k="熱氣球 zephyr b7 014_熱氣球_zephyr_b7 zephyr b7 ｜ 原創虛構熱氣球互動 3d 圖鑑">
   <span class="top"><span class="no">038</span><span class="kb">815 KB</span></span>
   <span class="type">熱氣球</span>
   <span class="model">ZEPHYR B7</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/039_AETHER_Z1.html" data-cat="空中與太空" data-k="齊柏林型飛艇 aether z1 015_飛艇_aether_z1 aether z1 ｜ 齊柏林型飛艇互動圖鑑（原創虛構）">
   <span class="top"><span class="no">039</span><span class="kb">814 KB</span></span>
   <span class="type">齊柏林型飛艇</span>
   <span class="model">AETHER Z1</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/040_DIGGER_E30.html" data-cat="工程機械" data-k="履帶挖土機 digger e30 016_挖土機_digger_e30 digger e30 ｜ 履帶挖土機互動圖鑑">
   <span class="top"><span class="no">040</span><span class="kb">816 KB</span></span>
   <span class="type">履帶挖土機</span>
   <span class="model">DIGGER E30</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/041_CRANE_L50.html" data-cat="工程機械" data-k=" crane l50 017_汽車起重機_crane_l50_汽車起重機 crane l50 汽車起重機｜互動 3d 圖鑑（原創虛構）">
   <span class="top"><span class="no">041</span><span class="kb">816 KB</span></span>
   <span class="type"></span>
   <span class="model">CRANE L50</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/042_TIDEWING_H4.html" data-cat="水上" data-k="氣墊船 tidewing h4 018_氣墊船_tidewing_h4 tidewing h4 ｜ 氣墊船互動圖鑑">
   <span class="top"><span class="no">042</span><span class="kb">814 KB</span></span>
   <span class="type">氣墊船</span>
   <span class="model">TIDEWING H4</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/043_SPLASH_J1.html" data-cat="水上" data-k="水上摩托車 splash j1 019_水上摩托車_splash_j1 splash j1 ｜ 水上摩托車互動圖鑑">
   <span class="top"><span class="no">043</span><span class="kb">810 KB</span></span>
   <span class="type">水上摩托車</span>
   <span class="model">SPLASH J1</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/044_BULWARK_M1.html" data-cat="工程機械" data-k="主力戰車 bulwark m1 020_坦克_bulwark_m1 bulwark m1 ｜ 主力戰車互動圖鑑">
   <span class="top"><span class="no">044</span><span class="kb">807 KB</span></span>
   <span class="type">主力戰車</span>
   <span class="model">BULWARK M1</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/045_GRAND_HORIZON.html" data-cat="水上" data-k="郵輪 grand horizon 001_郵輪_grand_horizon grand horizon ｜ 郵輪互動 3d 圖鑑">
   <span class="top"><span class="no">045</span><span class="kb">811 KB</span></span>
   <span class="type">郵輪</span>
   <span class="model">GRAND HORIZON</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/046_WINDWALKER_40.html" data-cat="水上" data-k="單體帆船 windwalker 40 002_帆船_windwalker_40 windwalker 40 ｜ 單體帆船互動圖鑑">
   <span class="top"><span class="no">046</span><span class="kb">807 KB</span></span>
   <span class="type">單體帆船</span>
   <span class="model">WINDWALKER 40</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/047_SEAHARVEST_12.html" data-cat="水上" data-k="近海漁船 seaharvest 12 003_漁船_seaharvest_12 seaharvest 12 ｜ 近海漁船互動圖鑑">
   <span class="top"><span class="no">047</span><span class="kb">811 KB</span></span>
   <span class="type">近海漁船</span>
   <span class="model">SEAHARVEST 12</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/048_SPEEDSTAR_32.html" data-cat="水上" data-k="豪華快艇 speedstar 32 004_快艇_speedstar_32 speedstar 32 ｜ 原創虛構豪華快艇互動 3d 圖鑑">
   <span class="top"><span class="no">048</span><span class="kb">809 KB</span></span>
   <span class="type">豪華快艇</span>
   <span class="model">SPEEDSTAR 32</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/049_HARBOR_ACE.html" data-cat="水上" data-k="港灣拖船 harbor ace 005_拖船_harbor_ace harbor ace ｜ 港灣拖船互動圖鑑">
   <span class="top"><span class="no">049</span><span class="kb">808 KB</span></span>
   <span class="type">港灣拖船</span>
   <span class="model">HARBOR ACE</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/050_CHANNEL_LINK.html" data-cat="水上" data-k="汽車渡輪 channel link 006_渡輪_channel_link channel link ｜ 原創汽車渡輪 3d 圖鑑">
   <span class="top"><span class="no">050</span><span class="kb">820 KB</span></span>
   <span class="type">汽車渡輪</span>
   <span class="model">CHANNEL LINK</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/051_POLARIS_ICE.html" data-cat="水上" data-k="極地破冰船 polaris ice 007_破冰船_polaris_ice polaris ice ｜ 極地破冰船互動 3d 圖鑑">
   <span class="top"><span class="no">051</span><span class="kb">820 KB</span></span>
   <span class="type">極地破冰船</span>
   <span class="model">POLARIS ICE</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/052_PADDLER_K2.html" data-cat="水上" data-k="雙人獨木舟 paddler k2 008_獨木舟_paddler_k2 paddler k2 ｜ 雙人獨木舟互動圖鑑">
   <span class="top"><span class="no">052</span><span class="kb">800 KB</span></span>
   <span class="type">雙人獨木舟</span>
   <span class="model">PADDLER K2</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/053_FALCON_FX_1.html" data-cat="空中與太空" data-k="單座噴射戰鬥機 falcon fx-1 009_戰鬥機_falcon_fx-1 falcon fx-1 ｜ 單座噴射戰鬥機 3d 圖鑑">
   <span class="top"><span class="no">053</span><span class="kb">812 KB</span></span>
   <span class="type">單座噴射戰鬥機</span>
   <span class="model">FALCON FX-1</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/054_CARGO_LIFT_C_7.html" data-cat="空中與太空" data-k="大型貨機 cargo lift c-7 010_貨機_cargo_lift_c-7 cargo lift c-7 ｜ 大型貨機互動 3d 圖鑑">
   <span class="top"><span class="no">054</span><span class="kb">819 KB</span></span>
   <span class="type">大型貨機</span>
   <span class="model">CARGO LIFT C-7</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/055_SEAPLANE_S_6.html" data-cat="水上" data-k="雙浮筒水上飛機 seaplane s-6 011_水上飛機_seaplane_s-6 seaplane s-6 ｜ 雙浮筒水上飛機互動 3d 圖鑑">
   <span class="top"><span class="no">055</span><span class="kb">807 KB</span></span>
   <span class="type">雙浮筒水上飛機</span>
   <span class="model">SEAPLANE S-6</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
 </a>
 <a class="card" href="vehicles/056_HERITAGE_B_2.html" data-cat="空中與太空" data-k=" heritage b-2 012_雙翼機_heritage_b-2 heritage b-2 傳承雙翼機 ｜ 互動 3d 圖鑑">
   <span class="top"><span class="no">056</span><span class="kb">868 KB</span></span>
   <span class="type"></span>
   <span class="model">HERITAGE B-2</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/057_GLIDER_G_3.html" data-cat="空中與太空" data-k="單座滑翔機 glider g-3 013_滑翔機_glider_g-3 glider g-3 ｜ 單座滑翔機互動圖鑑">
   <span class="top"><span class="no">057</span><span class="kb">808 KB</span></span>
   <span class="type">單座滑翔機</span>
   <span class="model">GLIDER G-3</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/058_SKYEYE_Q4.html" data-cat="空中與太空" data-k="四旋翼空拍無人機 skyeye q4 014_無人機_skyeye_q4 skyeye q4 ｜ 四旋翼空拍無人機 互動圖鑑">
   <span class="top"><span class="no">058</span><span class="kb">803 KB</span></span>
   <span class="type">四旋翼空拍無人機</span>
   <span class="model">SKYEYE Q4</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/059_OV_1.html" data-cat="空中與太空" data-k="太空梭 ov-1 015_太空梭_ov-1 軌道機 ov-1 ｜ 太空梭互動 3d 圖鑑">
   <span class="top"><span class="no">059</span><span class="kb">810 KB</span></span>
   <span class="type">太空梭</span>
   <span class="model">OV-1</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/060_LUNA_ROVER_LR_6.html" data-cat="空中與太空" data-k="六輪月球車 luna rover lr-6 016_月球車_luna_rover_lr-6 luna rover lr-6 ｜ 六輪月球車互動圖鑑">
   <span class="top"><span class="no">060</span><span class="kb">828 KB</span></span>
   <span class="type">六輪月球車</span>
   <span class="model">LUNA ROVER LR-6</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/061_JP_2.html" data-cat="空中與太空" data-k="個人噴射背包 jp-2 017_噴射背包_火隼_jp-2 火隼 jp-2 · 個人噴射背包互動圖鑑（原創虛構）">
   <span class="top"><span class="no">061</span><span class="kb">805 KB</span></span>
   <span class="type">個人噴射背包</span>
   <span class="model">JP-2</span>
-  <span class="badge">空中與太空</span>
+  <span class="badge b-空中與太空">空中與太空</span>
 </a>
 <a class="card" href="vehicles/062_METRO_M8.html" data-cat="軌道" data-k="捷運電聯車 metro m8 018_地鐵_metro_m8 metro m8 ｜ 捷運電聯車互動圖鑑">
   <span class="top"><span class="no">062</span><span class="kb">878 KB</span></span>
   <span class="type">捷運電聯車</span>
   <span class="model">METRO M8</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/063_TRAM_T3.html" data-cat="軌道" data-k="路面電車 tram t3 019_路面電車_tram_t3 tram t3 ｜ 原創路面電車互動圖鑑">
   <span class="top"><span class="no">063</span><span class="kb">813 KB</span></span>
   <span class="type">路面電車</span>
   <span class="model">TRAM T3</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/064_ALPINE_C2.html" data-cat="軌道" data-k="登山纜車車廂 alpine c2 020_登山纜車_alpine_c2 alpine c2 ｜ 登山纜車車廂互動 3d 圖鑑">
   <span class="top"><span class="no">064</span><span class="kb">806 KB</span></span>
   <span class="type">登山纜車車廂</span>
   <span class="model">ALPINE C2</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/065_MONO_S5.html" data-cat="軌道" data-k="跨座式單軌列車 mono s5 021_單軌列車_mono_s5 mono s5 ｜ 跨座式單軌列車互動 3d 圖鑑">
   <span class="top"><span class="no">065</span><span class="kb">815 KB</span></span>
   <span class="type">跨座式單軌列車</span>
   <span class="model">MONO S5</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/066_MINECART_MC_1.html" data-cat="軌道" data-k=" minecart mc-1 022_礦車_minecart_mc-1 minecart mc-1 礦車 ｜ 原創虛構互動 3d 圖鑑">
   <span class="top"><span class="no">066</span><span class="kb">804 KB</span></span>
   <span class="type"></span>
   <span class="model">MINECART MC-1</span>
-  <span class="badge">軌道</span>
+  <span class="badge b-軌道">軌道</span>
 </a>
 <a class="card" href="vehicles/067_BULLDOZER_D9.html" data-cat="工程機械" data-k="履帶推土機 bulldozer d9 023_推土機_bulldozer_d9 bulldozer d9 ｜ 履帶推土機互動圖鑑">
   <span class="top"><span class="no">067</span><span class="kb">810 KB</span></span>
   <span class="type">履帶推土機</span>
   <span class="model">BULLDOZER D9</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/068_ROLLER_R6.html" data-cat="工程機械" data-k="震動壓路機 roller r6 024_壓路機_roller_r6 roller r6 ｜ 原創虛構震動壓路機 3d 圖鑑">
   <span class="top"><span class="no">068</span><span class="kb">805 KB</span></span>
   <span class="type">震動壓路機</span>
   <span class="model">ROLLER R6</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/069_SKIDLOADER_S7.html" data-cat="工程機械" data-k="輪式鏟裝機 skidloader s7 025_鏟裝機_skidloader_s7 skidloader s7 ｜ 輪式鏟裝機 3d 圖鑑">
   <span class="top"><span class="no">069</span><span class="kb">901 KB</span></span>
   <span class="type">輪式鏟裝機</span>
   <span class="model">SKIDLOADER S7</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/070_PUMP_P52.html" data-cat="工程機械" data-k="混凝土泵車 pump p52 026_混凝土泵車_pump_p52 pump p52 ｜ 混凝土泵車互動圖鑑">
   <span class="top"><span class="no">070</span><span class="kb">881 KB</span></span>
   <span class="type">混凝土泵車</span>
   <span class="model">PUMP P52</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/071_LIFTPRO_S12.html" data-cat="工程機械" data-k="剪叉式高空作業平台 liftpro s12 027_高空作業車_liftpro_s12 liftpro s12 ｜ 剪叉式高空作業平台互動圖鑑">
   <span class="top"><span class="no">071</span><span class="kb">806 KB</span></span>
   <span class="type">剪叉式高空作業平台</span>
   <span class="model">LIFTPRO S12</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/072_TOWER_T5.html" data-cat="工程機械" data-k="拖吊車 tower t5 028_拖吊車_tower_t5 tower t5 ｜ 原創拖吊車互動 3d 圖鑑">
   <span class="top"><span class="no">072</span><span class="kb">874 KB</span></span>
   <span class="type">拖吊車</span>
   <span class="model">TOWER T5</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/073_TANKER_F8.html" data-cat="工程機械" data-k="油罐車 tanker f8 029_油罐車_tanker_f8 tanker f8 ｜ 原創油罐車互動 3d 圖鑑">
   <span class="top"><span class="no">073</span><span class="kb">818 KB</span></span>
   <span class="type">油罐車</span>
   <span class="model">TANKER F8</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/074_AQUALIS_SPRINKLER_W3.html" data-cat="工程機械" data-k="灑水車 aqualis sprinkler w3 030_灑水車_sprinkler_w3 aqualis sprinkler w3｜灑水車 3d 互動圖鑑">
   <span class="top"><span class="no">074</span><span class="kb">898 KB</span></span>
   <span class="type">灑水車</span>
   <span class="model">AQUALIS SPRINKLER W3</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/075_SWEEPER_V4.html" data-cat="工程機械" data-k="道路掃街車 sweeper v4 031_掃街車_sweeper_v4 sweeper v4 ｜ 道路掃街車互動 3d 圖鑑（原創虛構）">
   <span class="top"><span class="no">075</span><span class="kb">878 KB</span></span>
   <span class="type">道路掃街車</span>
   <span class="model">SWEEPER V4</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/076_HOVAN_RECYCLE_R2.html" data-cat="工程機械" data-k="資源回收車 hovan recycle r2 032_資源回收車_hovan_recycle_r2 hovan recycle r2 ｜ 資源回收車互動圖鑑">
   <span class="top"><span class="no">076</span><span class="kb">881 KB</span></span>
   <span class="type">資源回收車</span>
   <span class="model">HOVAN RECYCLE R2</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/077_HARVESTER_H8.html" data-cat="農林與雪地" data-k="聯合收割機 harvester h8 033_聯合收割機_harvester_h8 harvester h8 ｜ 原創虛構聯合收割機 3d 圖鑑">
   <span class="top"><span class="no">077</span><span class="kb">818 KB</span></span>
   <span class="type">聯合收割機</span>
   <span class="model">HARVESTER H8</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/078_RICE_PLANT_P4.html" data-cat="農林與雪地" data-k="乘坐式插秧機 rice plant p4 034_插秧機_rice_plant_p4 rice plant p4 ｜ 乘坐式插秧機 互動 3d 圖鑑（原創虛構）">
   <span class="top"><span class="no">078</span><span class="kb">896 KB</span></span>
   <span class="type">乘坐式插秧機</span>
   <span class="model">RICE PLANT P4</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/079_SPRAYER_A6.html" data-cat="農林與雪地" data-k="自走式農用噴藥車 sprayer a6 035_農用噴藥車_sprayer_a6 sprayer a6 ｜ 自走式農用噴藥車 互動圖鑑">
   <span class="top"><span class="no">079</span><span class="kb">882 KB</span></span>
   <span class="type">自走式農用噴藥車</span>
   <span class="model">SPRAYER A6</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/080_TIMBER_T4.html" data-cat="農林與雪地" data-k="輪式林業集材車 timber t4 036_林業集材車_timber_t4 timber t4 ｜ 輪式林業集材車 互動圖鑑">
   <span class="top"><span class="no">080</span><span class="kb">957 KB</span></span>
   <span class="type">輪式林業集材車</span>
   <span class="model">TIMBER T4</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/081_SNOWCAT_S3.html" data-cat="農林與雪地" data-k="雪地履帶車 snowcat s3 037_雪地履帶車_snowcat_s3 snowcat s3 ｜ 雪地履帶車互動圖鑑">
   <span class="top"><span class="no">081</span><span class="kb">809 KB</span></span>
   <span class="type">雪地履帶車</span>
   <span class="model">SNOWCAT S3</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/082_SNOWPLOW_P7.html" data-cat="農林與雪地" data-k="大型除雪車 snowplow p7 038_除雪車_snowplow_p7 snowplow p7 ｜ 大型除雪車互動 3d 圖鑑（原創虛構）">
   <span class="top"><span class="no">082</span><span class="kb">840 KB</span></span>
   <span class="type">大型除雪車</span>
   <span class="model">SNOWPLOW P7</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/083_A4.html" data-cat="農林與雪地" data-k=" a4 039_全地形車_荒隼_a4 荒隼 a4 全地形車 ｜ 原創虛構互動 3d 圖鑑">
   <span class="top"><span class="no">083</span><span class="kb">876 KB</span></span>
   <span class="type"></span>
   <span class="model">A4</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/084_VERDA_G2.html" data-cat="農林與雪地" data-k="電動高爾夫球車 verda g2 040_高爾夫球車_verda_g2 verda g2 ｜ 電動高爾夫球車互動圖鑑">
   <span class="top"><span class="no">084</span><span class="kb">872 KB</span></span>
   <span class="type">電動高爾夫球車</span>
   <span class="model">VERDA G2</span>
-  <span class="badge">農林與雪地</span>
+  <span class="badge b-農林與雪地">農林與雪地</span>
 </a>
 <a class="card" href="vehicles/085_VOLTA_M3.html" data-cat="一般與服務車輛" data-k="四輪電動代步車 volta m3 041_電動代步車_volta_m3 volta m3 ｜ 四輪電動代步車互動圖鑑">
   <span class="top"><span class="no">085</span><span class="kb">804 KB</span></span>
   <span class="type">四輪電動代步車</span>
   <span class="model">VOLTA M3</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/086_PARCELO_D6.html" data-cat="一般與服務車輛" data-k="六輪配送機器人 parcelo d6 042_配送機器人_parcelo_d6 parcelo d6 ｜ 六輪配送機器人互動圖鑑（原創虛構）">
   <span class="top"><span class="no">086</span><span class="kb">870 KB</span></span>
   <span class="type">六輪配送機器人</span>
   <span class="model">PARCELO D6</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/087_TUG_T3.html" data-cat="一般與服務車輛" data-k="機場行李牽引車 tug t3 043_機場行李牽引車_tug_t3 tug t3 ｜ 機場行李牽引車互動 3d 圖鑑（原創虛構）">
   <span class="top"><span class="no">087</span><span class="kb">816 KB</span></span>
   <span class="type">機場行李牽引車</span>
   <span class="model">TUG T3</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/088_APRON_B10.html" data-cat="一般與服務車輛" data-k="機場航廈擺渡車 apron b10 044_機場擺渡車_apron_b10 apron b10 ｜ 機場航廈擺渡車互動 3d 圖鑑">
   <span class="top"><span class="no">088</span><span class="kb">876 KB</span></span>
   <span class="type">機場航廈擺渡車</span>
   <span class="model">APRON B10</span>
-  <span class="badge">一般與服務車輛</span>
+  <span class="badge b-一般與服務車輛">一般與服務車輛</span>
 </a>
 <a class="card" href="vehicles/089_QUAY_Q65.html" data-cat="工程機械" data-k="岸橋貨櫃起重機 quay q65 045_岸橋貨櫃起重機_quay_q65 quay q65 ｜ 岸橋貨櫃起重機互動圖鑑">
   <span class="top"><span class="no">089</span><span class="kb">815 KB</span></span>
   <span class="type">岸橋貨櫃起重機</span>
   <span class="model">QUAY Q65</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/090_TOWER_T80.html" data-cat="工程機械" data-k="塔式起重機 tower t80 046_塔式起重機_tower_t80 tower t80 ｜ 塔式起重機互動 3d 圖鑑">
   <span class="top"><span class="no">090</span><span class="kb">809 KB</span></span>
   <span class="type">塔式起重機</span>
   <span class="model">TOWER T80</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/091_DRILLER_D4.html" data-cat="工程機械" data-k="半潛式鑽井平台 driller d4 047_海上鑽油平台_driller_d4 driller d4 ｜ 半潛式鑽井平台 互動圖鑑">
   <span class="top"><span class="no">091</span><span class="kb">821 KB</span></span>
   <span class="type">半潛式鑽井平台</span>
   <span class="model">DRILLER D4</span>
-  <span class="badge">工程機械</span>
+  <span class="badge b-工程機械">工程機械</span>
 </a>
 <a class="card" href="vehicles/092_LANDER_L5.html" data-cat="水上" data-k="氣墊登陸艇 lander l5 048_登陸艇_lander_l5 lander l5 ｜ 氣墊登陸艇互動圖鑑">
   <span class="top"><span class="no">092</span><span class="kb">911 KB</span></span>
   <span class="type">氣墊登陸艇</span>
   <span class="model">LANDER L5</span>
-  <span class="badge">水上</span>
+  <span class="badge b-水上">水上</span>
+</a>
+<a class="card" href="vehicles/093_TESLA_TESLA_MODEL_S.html" data-cat="特斯拉" data-k="model s（電動轎跑） tesla model s 特斯拉 tesla">
+  <span class="top"><span class="no">093</span><span class="kb">885 KB</span></span>
+  <span class="type">Model S（電動轎跑）</span>
+  <span class="model">Tesla Model S</span>
+  <span class="badge b-特斯拉">特斯拉</span>
+</a>
+<a class="card" href="vehicles/094_TESLA_TESLA_ROADSTER_2026.html" data-cat="特斯拉" data-k="roadster 2026（電動跑車） tesla roadster 2026 特斯拉 tesla">
+  <span class="top"><span class="no">094</span><span class="kb">878 KB</span></span>
+  <span class="type">Roadster 2026（電動跑車）</span>
+  <span class="model">Tesla Roadster 2026</span>
+  <span class="badge b-特斯拉">特斯拉</span>
+</a>
+<a class="card" href="vehicles/095_TESLA_TESLA_CYBERCAB.html" data-cat="特斯拉" data-k="cybercab（自駕計程車） tesla cybercab 特斯拉 tesla">
+  <span class="top"><span class="no">095</span><span class="kb">874 KB</span></span>
+  <span class="type">Cybercab（自駕計程車）</span>
+  <span class="model">Tesla Cybercab</span>
+  <span class="badge b-特斯拉">特斯拉</span>
+</a>
+<a class="card" href="vehicles/096_TESLA_TESLA_SEMI.html" data-cat="特斯拉" data-k="semi（電動曳引車） tesla semi 特斯拉 tesla">
+  <span class="top"><span class="no">096</span><span class="kb">896 KB</span></span>
+  <span class="type">Semi（電動曳引車）</span>
+  <span class="model">Tesla Semi</span>
+  <span class="badge b-特斯拉">特斯拉</span>
+</a>
+<a class="card" href="vehicles/097_TESLA_TESLA_ROADSTER_2008.html" data-cat="特斯拉" data-k="roadster 2008（初代電動跑車） tesla roadster 2008 特斯拉 tesla">
+  <span class="top"><span class="no">097</span><span class="kb">877 KB</span></span>
+  <span class="type">Roadster 2008（初代電動跑車）</span>
+  <span class="model">Tesla Roadster 2008</span>
+  <span class="badge b-特斯拉">特斯拉</span>
+</a>
+<a class="card" href="vehicles/098_TESLA_TESLA_MODEL_X_Y_3_CYBERTRUCK.html" data-cat="特斯拉" data-k="四車合集（model x／y／3／cybertruck） tesla model x / y / 3 / cybertruck 特斯拉 tesla">
+  <span class="top"><span class="no">098</span><span class="kb">3606 KB</span></span>
+  <span class="type">四車合集（Model X／Y／3／Cybertruck）</span>
+  <span class="model">Tesla Model X / Y / 3 / Cybertruck</span>
+  <span class="badge b-特斯拉">特斯拉</span>
 </a>
   </div>
   <div class="empty hide" id="e">沒有符合的載具，換個關鍵字試試</div>
 </main>
 <footer>
   使用方式：點卡片進入該載具圖鑑，瀏覽器「上一頁」回到這裡。<br>
-  模型由 workbuddy-ai/deepseek-v4.1-flash 子代理生成，經離線 Chrome 實測（0 錯誤、0 外部請求）。
+  原創虛構載具由 workbuddy-ai/deepseek-v4.1-flash 子代理生成；特斯拉系列為真實車款 3D 圖鑑。
 </footer>
 <script>
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],chips=[...document.querySelectorAll('.chip')],e=document.getElementById('e'),cnt=document.getElementById('cnt');
 let cur='全部';
 function apply(){const s=q.value.trim().toLowerCase();let n=0;
 cards.forEach(c=>{const ok=(cur==='全部'||c.dataset.cat===cur)&&(!s||c.dataset.k.includes(s));c.classList.toggle('hide',!ok);if(ok)n++;});
-e.classList.toggle('hide',n>0);cnt.textContent='顯示 '+n+' / 92 台';}
+e.classList.toggle('hide',n>0);cnt.textContent='顯示 '+n+' / 98 台';}
 chips.forEach(ch=>ch.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('on'));ch.classList.add('on');cur=ch.dataset.c;apply();}));
 q.addEventListener('input',apply);
 apply();

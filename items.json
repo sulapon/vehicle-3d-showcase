@@ -1102,5 +1102,77 @@
   "type_zh": "氣墊登陸艇",
   "model": "LANDER L5",
   "k": "氣墊登陸艇 lander l5 048_登陸艇_lander_l5 lander l5 ｜ 氣墊登陸艇互動圖鑑"
+ },
+ {
+  "no": "093",
+  "file": "vehicles/093_TESLA_TESLA_MODEL_S.html",
+  "group": "特斯拉",
+  "cn": "01_Tesla_Model_S_deepseek-v4.1-flash_20261229_2115.html",
+  "title": "Tesla Model S",
+  "cat": "特斯拉",
+  "kb": 885,
+  "type_zh": "Model S（電動轎跑）",
+  "model": "Tesla Model S",
+  "k": "model s（電動轎跑） tesla model s 特斯拉 tesla"
+ },
+ {
+  "no": "094",
+  "file": "vehicles/094_TESLA_TESLA_ROADSTER_2026.html",
+  "group": "特斯拉",
+  "cn": "02_Tesla_Roadster_2026_deepseek-v4.1-flash_20261229_2115.html",
+  "title": "Tesla Roadster 2026",
+  "cat": "特斯拉",
+  "kb": 878,
+  "type_zh": "Roadster 2026（電動跑車）",
+  "model": "Tesla Roadster 2026",
+  "k": "roadster 2026（電動跑車） tesla roadster 2026 特斯拉 tesla"
+ },
+ {
+  "no": "095",
+  "file": "vehicles/095_TESLA_TESLA_CYBERCAB.html",
+  "group": "特斯拉",
+  "cn": "03_Tesla_Cybercab_deepseek-v4.1-flash_20261229_2115.html",
+  "title": "Tesla Cybercab",
+  "cat": "特斯拉",
+  "kb": 874,
+  "type_zh": "Cybercab（自駕計程車）",
+  "model": "Tesla Cybercab",
+  "k": "cybercab（自駕計程車） tesla cybercab 特斯拉 tesla"
+ },
+ {
+  "no": "096",
+  "file": "vehicles/096_TESLA_TESLA_SEMI.html",
+  "group": "特斯拉",
+  "cn": "04_Tesla_Semi_deepseek-v4.1-flash_20261229_2115.html",
+  "title": "Tesla Semi",
+  "cat": "特斯拉",
+  "kb": 896,
+  "type_zh": "Semi（電動曳引車）",
+  "model": "Tesla Semi",
+  "k": "semi（電動曳引車） tesla semi 特斯拉 tesla"
+ },
+ {
+  "no": "097",
+  "file": "vehicles/097_TESLA_TESLA_ROADSTER_2008.html",
+  "group": "特斯拉",
+  "cn": "05_Tesla_Roadster_2008_deepseek-v4.1-flash_20261229_2115.html",
+  "title": "Tesla Roadster 2008",
+  "cat": "特斯拉",
+  "kb": 877,
+  "type_zh": "Roadster 2008（初代電動跑車）",
+  "model": "Tesla Roadster 2008",
+  "k": "roadster 2008（初代電動跑車） tesla roadster 2008 特斯拉 tesla"
+ },
+ {
+  "no": "098",
+  "file": "vehicles/098_TESLA_TESLA_MODEL_X_Y_3_CYBERTRUCK.html",
+  "group": "特斯拉",
+  "cn": "特斯拉四車合集_ModelX_ModelY_Model3_Cybertruck_20261229_1951.html",
+  "title": "Tesla Model X / Y / 3 / Cybertruck",
+  "cat": "特斯拉",
+  "kb": 3606,
+  "type_zh": "四車合集（Model X／Y／3／Cybertruck）",
+  "model": "Tesla Model X / Y / 3 / Cybertruck",
+  "k": "四車合集（model x／y／3／cybertruck） tesla model x / y / 3 / cybertruck 特斯拉 tesla"
  }
 ]
