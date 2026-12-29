@@ -1,7 +1,7 @@
 [
  {
   "no": "001",
-  "file": "vehicles/001_AEROLUX_AX-9.html",
+  "file": "vehicles/001_AEROLUX_AX_9.html",
   "group": "五車",
   "cn": "01_AEROLUX_AX-9",
   "title": "AEROLUX AX-9 星刃 ｜ 原創中置引擎超跑互動圖鑑",
@@ -13,7 +13,7 @@
  },
  {
   "no": "002",
-  "file": "vehicles/002_NORTHFORGE_TR-8.html",
+  "file": "vehicles/002_TR_8.html",
   "group": "五車",
   "cn": "02_NORTHFORGE_TR-8",
   "title": "TR-8 巨像 ｜ 平頭重型曳引車互動圖鑑",
@@ -25,7 +25,7 @@
  },
  {
   "no": "003",
-  "file": "vehicles/003_HARVEST_HX-35.html",
+  "file": "vehicles/003_HARVEST_HX_35.html",
   "group": "五車",
   "cn": "03_HARVEST_HX-35",
   "title": "HARVEST HX-35 ｜ 3.5 噸平頭貨車互動圖鑑",
@@ -37,7 +37,7 @@
  },
  {
   "no": "004",
-  "file": "vehicles/004_LUMIQ_S1.html",
+  "file": "vehicles/004_LUMIQ.html",
   "group": "五車",
   "cn": "04_LUMIQ_S1",
   "title": "LUMIQ 光珀 S1 ｜ 電動速克達互動圖鑑",
@@ -49,7 +49,7 @@
  },
  {
   "no": "005",
-  "file": "vehicles/005_WILD_WL-125.html",
+  "file": "vehicles/005_WILD_WL_125.html",
   "group": "五車",
   "cn": "05_WILD_WL-125",
   "title": "WILD WL-125 ｜ 復古輕檔車互動圖鑑",
@@ -61,7 +61,7 @@
  },
  {
   "no": "006",
-  "file": "vehicles/006_VELOX_F-07.html",
+  "file": "vehicles/006_VELOX_F_07.html",
   "group": "二十車",
   "cn": "001_VELOX_F-07",
   "title": "VELOX F-07 ｜ 方程式賽車互動 3D 圖鑑",
@@ -73,7 +73,7 @@
  },
  {
   "no": "007",
-  "file": "vehicles/007_BLAZER_TF-11.html",
+  "file": "vehicles/007_BLAZER_TF_11.html",
   "group": "二十車",
   "cn": "002_BLAZER_TF-11",
   "title": "BLAZER TF-11 ｜ Top Fuel 直線加速車 3D 圖鑑",
@@ -85,7 +85,7 @@
  },
  {
   "no": "008",
-  "file": "vehicles/008_KART-X_125.html",
+  "file": "vehicles/008_KART_X_125.html",
   "group": "二十車",
   "cn": "003_KART-X_125",
   "title": "KART-X 125 ｜ 原創競技卡丁車 3D 圖鑑",
@@ -109,7 +109,7 @@
  },
  {
   "no": "010",
-  "file": "vehicles/010_DUNE-X_2.0.html",
+  "file": "vehicles/010_DUNE_X_2_0.html",
   "group": "二十車",
   "cn": "006_DUNE-X_2.0",
   "title": "DUNE-X 2.0 ｜ 原創沙灘越野車互動圖鑑",
@@ -133,7 +133,7 @@
  },
  {
   "no": "012",
-  "file": "vehicles/012_TASTY-1.html",
+  "file": "vehicles/012_TASTY_1.html",
   "group": "二十車",
   "cn": "009_TASTY-1",
   "title": "TASTY-1 ｜ 移動餐車互動圖鑑（原創虛構）",
@@ -205,7 +205,7 @@
  },
  {
   "no": "018",
-  "file": "vehicles/018_FARMO_T-90.html",
+  "file": "vehicles/018_FARMO_T_90.html",
   "group": "二十車",
   "cn": "016_FARMO_T-90",
   "title": "FARMO T-90 ｜ 農用拖拉機 3D 圖鑑",
@@ -265,7 +265,7 @@
  },
  {
   "no": "023",
-  "file": "vehicles/023_RIDGE_4x4_越野吉普.html",
+  "file": "vehicles/023_RIDGE_4.html",
   "group": "二十車",
   "cn": "05_RIDGE_4x4_越野吉普",
   "title": "RIDGE 4×4 ｜ 硬派越野吉普互動圖鑑",
@@ -277,7 +277,7 @@
  },
  {
   "no": "024",
-  "file": "vehicles/024_SCHOLAR_S1_校車.html",
+  "file": "vehicles/024_SCHOLAR_S1.html",
   "group": "二十車",
   "cn": "11_SCHOLAR_S1_校車",
   "title": "SCHOLAR S1 ｜ 經典長車頭校車 3D 圖鑑",
@@ -289,7 +289,7 @@
  },
  {
   "no": "025",
-  "file": "vehicles/025_民航客機_AERION_W-900.html",
+  "file": "vehicles/025_AERION_W_900.html",
   "group": "交通二十",
   "cn": "001_民航客機_AERION_W-900",
   "title": "AERION W-900 ｜ 廣體客機互動圖鑑",
@@ -301,7 +301,7 @@
  },
  {
   "no": "026",
-  "file": "vehicles/026_蒸汽火車_IRONHORSE_4-6-2.html",
+  "file": "vehicles/026_IRONHORSE_4_6_2.html",
   "group": "交通二十",
   "cn": "002_蒸汽火車_IRONHORSE_4-6-2",
   "title": "IRONHORSE 4-6-2 ｜ 蒸汽機車與煤水車互動圖鑑",
@@ -313,7 +313,7 @@
  },
  {
   "no": "027",
-  "file": "vehicles/027_高速列車_VELOCE_H-350.html",
+  "file": "vehicles/027_VELOCE_H_350.html",
   "group": "交通二十",
   "cn": "003_高速列車_VELOCE_H-350",
   "title": "VELOCE H-350 ｜ 高速電聯車互動 3D 圖鑑",
@@ -325,7 +325,7 @@
  },
  {
   "no": "028",
-  "file": "vehicles/028_貨櫃船_OCEAN_TITAN_CT-200.html",
+  "file": "vehicles/028_OCEAN_TITAN_CT_200.html",
   "group": "交通二十",
   "cn": "004_貨櫃船_OCEAN_TITAN_CT-200",
   "title": "OCEAN TITAN CT-200 ｜ 貨櫃輪互動圖鑑",
@@ -337,7 +337,7 @@
  },
  {
   "no": "029",
-  "file": "vehicles/029_太空火箭_ASTRA_LIFT-9.html",
+  "file": "vehicles/029_ASTRA_LIFT_9.html",
   "group": "交通二十",
   "cn": "005_太空火箭_ASTRA_LIFT-9",
   "title": "ASTRA LIFT-9 ｜ 多節運載火箭互動圖鑑",
@@ -349,7 +349,7 @@
  },
  {
   "no": "030",
-  "file": "vehicles/030_腳踏車_AEROFLY_R1.html",
+  "file": "vehicles/030_AEROFLY_R1.html",
   "group": "交通二十",
   "cn": "006_腳踏車_AEROFLY_R1",
   "title": "AEROFLY R1 ｜ 原創公路車 3D 圖鑑",
@@ -361,7 +361,7 @@
  },
  {
   "no": "031",
-  "file": "vehicles/031_市區公車_METROCITY_B12.html",
+  "file": "vehicles/031_METROCITY_B12.html",
   "group": "交通二十",
   "cn": "007_市區公車_METROCITY_B12",
   "title": "METROCITY B12 ｜ 低底盤市區公車互動 3D 圖鑑",
@@ -373,7 +373,7 @@
  },
  {
   "no": "032",
-  "file": "vehicles/032_水箱消防車_HYDRANT_P-12.html",
+  "file": "vehicles/032_HYDRANT_P_12.html",
   "group": "交通二十",
   "cn": "008_水箱消防車_HYDRANT_P-12",
   "title": "HYDRANT P-12 ｜ 水箱消防車互動圖鑑",
@@ -385,7 +385,7 @@
  },
  {
   "no": "033",
-  "file": "vehicles/033_警車_PATROL_S4.html",
+  "file": "vehicles/033_PATROL_S4.html",
   "group": "交通二十",
   "cn": "009_警車_PATROL_S4",
   "title": "PATROL S4 ｜ 巡邏警車互動圖鑑",
@@ -397,7 +397,7 @@
  },
  {
   "no": "034",
-  "file": "vehicles/034_加護型救護車_LIFELINE_C3_加護型救護車.html",
+  "file": "vehicles/034_LIFELINE_C3.html",
   "group": "交通二十",
   "cn": "010_加護型救護車_LIFELINE_C3_加護型救護車",
   "title": "LIFELINE C3 加護型救護車 ｜ 原創虛構 3D 圖鑑",
@@ -409,7 +409,7 @@
  },
  {
   "no": "035",
-  "file": "vehicles/035_計程車_CABBY_T2_計程車.html",
+  "file": "vehicles/035_CABBY_T2.html",
   "group": "交通二十",
   "cn": "011_計程車_CABBY_T2_計程車",
   "title": "CABBY T2 計程車｜原創虛構互動 3D 圖鑑",
@@ -421,7 +421,7 @@
  },
  {
   "no": "036",
-  "file": "vehicles/036_直升機_SKYLARK_H2.html",
+  "file": "vehicles/036_SKYLARK_H2.html",
   "group": "交通二十",
   "cn": "012_直升機_SKYLARK_H2",
   "title": "SKYLARK H2 ｜ 直升機互動圖鑑",
@@ -433,7 +433,7 @@
  },
  {
   "no": "037",
-  "file": "vehicles/037_潛水艇_ABYSS_R-3.html",
+  "file": "vehicles/037_ABYSS_R_3.html",
   "group": "交通二十",
   "cn": "013_潛水艇_ABYSS_R-3",
   "title": "ABYSS R-3 ｜ 原創研究潛水艇互動圖鑑",
@@ -445,7 +445,7 @@
  },
  {
   "no": "038",
-  "file": "vehicles/038_熱氣球_ZEPHYR_B7.html",
+  "file": "vehicles/038_ZEPHYR_B7.html",
   "group": "交通二十",
   "cn": "014_熱氣球_ZEPHYR_B7",
   "title": "ZEPHYR B7 ｜ 原創虛構熱氣球互動 3D 圖鑑",
@@ -457,7 +457,7 @@
  },
  {
   "no": "039",
-  "file": "vehicles/039_飛艇_AETHER_Z1.html",
+  "file": "vehicles/039_AETHER_Z1.html",
   "group": "交通二十",
   "cn": "015_飛艇_AETHER_Z1",
   "title": "AETHER Z1 ｜ 齊柏林型飛艇互動圖鑑（原創虛構）",
@@ -469,7 +469,7 @@
  },
  {
   "no": "040",
-  "file": "vehicles/040_挖土機_DIGGER_E30.html",
+  "file": "vehicles/040_DIGGER_E30.html",
   "group": "交通二十",
   "cn": "016_挖土機_DIGGER_E30",
   "title": "DIGGER E30 ｜ 履帶挖土機互動圖鑑",
@@ -481,7 +481,7 @@
  },
  {
   "no": "041",
-  "file": "vehicles/041_汽車起重機_CRANE_L50_汽車起重機.html",
+  "file": "vehicles/041_CRANE_L50.html",
   "group": "交通二十",
   "cn": "017_汽車起重機_CRANE_L50_汽車起重機",
   "title": "CRANE L50 汽車起重機｜互動 3D 圖鑑（原創虛構）",
@@ -493,7 +493,7 @@
  },
  {
   "no": "042",
-  "file": "vehicles/042_氣墊船_TIDEWING_H4.html",
+  "file": "vehicles/042_TIDEWING_H4.html",
   "group": "交通二十",
   "cn": "018_氣墊船_TIDEWING_H4",
   "title": "TIDEWING H4 ｜ 氣墊船互動圖鑑",
@@ -505,7 +505,7 @@
  },
  {
   "no": "043",
-  "file": "vehicles/043_水上摩托車_SPLASH_J1.html",
+  "file": "vehicles/043_SPLASH_J1.html",
   "group": "交通二十",
   "cn": "019_水上摩托車_SPLASH_J1",
   "title": "SPLASH J1 ｜ 水上摩托車互動圖鑑",
@@ -517,7 +517,7 @@
  },
  {
   "no": "044",
-  "file": "vehicles/044_坦克_BULWARK_M1.html",
+  "file": "vehicles/044_BULWARK_M1.html",
   "group": "交通二十",
   "cn": "020_坦克_BULWARK_M1",
   "title": "BULWARK M1 ｜ 主力戰車互動圖鑑",
@@ -529,7 +529,7 @@
  },
  {
   "no": "045",
-  "file": "vehicles/045_郵輪_GRAND_HORIZON.html",
+  "file": "vehicles/045_GRAND_HORIZON.html",
   "group": "四十八",
   "cn": "001_郵輪_GRAND_HORIZON",
   "title": "GRAND HORIZON ｜ 郵輪互動 3D 圖鑑",
@@ -541,7 +541,7 @@
  },
  {
   "no": "046",
-  "file": "vehicles/046_帆船_WINDWALKER_40.html",
+  "file": "vehicles/046_WINDWALKER_40.html",
   "group": "四十八",
   "cn": "002_帆船_WINDWALKER_40",
   "title": "WINDWALKER 40 ｜ 單體帆船互動圖鑑",
@@ -553,7 +553,7 @@
  },
  {
   "no": "047",
-  "file": "vehicles/047_漁船_SEAHARVEST_12.html",
+  "file": "vehicles/047_SEAHARVEST_12.html",
   "group": "四十八",
   "cn": "003_漁船_SEAHARVEST_12",
   "title": "SEAHARVEST 12 ｜ 近海漁船互動圖鑑",
@@ -565,7 +565,7 @@
  },
  {
   "no": "048",
-  "file": "vehicles/048_快艇_SPEEDSTAR_32.html",
+  "file": "vehicles/048_SPEEDSTAR_32.html",
   "group": "四十八",
   "cn": "004_快艇_SPEEDSTAR_32",
   "title": "SPEEDSTAR 32 ｜ 原創虛構豪華快艇互動 3D 圖鑑",
@@ -577,7 +577,7 @@
  },
  {
   "no": "049",
-  "file": "vehicles/049_拖船_HARBOR_ACE.html",
+  "file": "vehicles/049_HARBOR_ACE.html",
   "group": "四十八",
   "cn": "005_拖船_HARBOR_ACE",
   "title": "HARBOR ACE ｜ 港灣拖船互動圖鑑",
@@ -589,7 +589,7 @@
  },
  {
   "no": "050",
-  "file": "vehicles/050_渡輪_CHANNEL_LINK.html",
+  "file": "vehicles/050_CHANNEL_LINK.html",
   "group": "四十八",
   "cn": "006_渡輪_CHANNEL_LINK",
   "title": "CHANNEL LINK ｜ 原創汽車渡輪 3D 圖鑑",
@@ -601,7 +601,7 @@
  },
  {
   "no": "051",
-  "file": "vehicles/051_破冰船_POLARIS_ICE.html",
+  "file": "vehicles/051_POLARIS_ICE.html",
   "group": "四十八",
   "cn": "007_破冰船_POLARIS_ICE",
   "title": "POLARIS ICE ｜ 極地破冰船互動 3D 圖鑑",
@@ -613,7 +613,7 @@
  },
  {
   "no": "052",
-  "file": "vehicles/052_獨木舟_PADDLER_K2.html",
+  "file": "vehicles/052_PADDLER_K2.html",
   "group": "四十八",
   "cn": "008_獨木舟_PADDLER_K2",
   "title": "PADDLER K2 ｜ 雙人獨木舟互動圖鑑",
@@ -625,7 +625,7 @@
  },
  {
   "no": "053",
-  "file": "vehicles/053_戰鬥機_FALCON_FX-1.html",
+  "file": "vehicles/053_FALCON_FX_1.html",
   "group": "四十八",
   "cn": "009_戰鬥機_FALCON_FX-1",
   "title": "FALCON FX-1 ｜ 單座噴射戰鬥機 3D 圖鑑",
@@ -637,7 +637,7 @@
  },
  {
   "no": "054",
-  "file": "vehicles/054_貨機_CARGO_LIFT_C-7.html",
+  "file": "vehicles/054_CARGO_LIFT_C_7.html",
   "group": "四十八",
   "cn": "010_貨機_CARGO_LIFT_C-7",
   "title": "CARGO LIFT C-7 ｜ 大型貨機互動 3D 圖鑑",
@@ -649,7 +649,7 @@
  },
  {
   "no": "055",
-  "file": "vehicles/055_水上飛機_SEAPLANE_S-6.html",
+  "file": "vehicles/055_SEAPLANE_S_6.html",
   "group": "四十八",
   "cn": "011_水上飛機_SEAPLANE_S-6",
   "title": "SEAPLANE S-6 ｜ 雙浮筒水上飛機互動 3D 圖鑑",
@@ -661,7 +661,7 @@
  },
  {
   "no": "056",
-  "file": "vehicles/056_雙翼機_HERITAGE_B-2.html",
+  "file": "vehicles/056_HERITAGE_B_2.html",
   "group": "四十八",
   "cn": "012_雙翼機_HERITAGE_B-2",
   "title": "HERITAGE B-2 傳承雙翼機 ｜ 互動 3D 圖鑑",
@@ -673,7 +673,7 @@
  },
  {
   "no": "057",
-  "file": "vehicles/057_滑翔機_GLIDER_G-3.html",
+  "file": "vehicles/057_GLIDER_G_3.html",
   "group": "四十八",
   "cn": "013_滑翔機_GLIDER_G-3",
   "title": "GLIDER G-3 ｜ 單座滑翔機互動圖鑑",
@@ -685,7 +685,7 @@
  },
  {
   "no": "058",
-  "file": "vehicles/058_無人機_SKYEYE_Q4.html",
+  "file": "vehicles/058_SKYEYE_Q4.html",
   "group": "四十八",
   "cn": "014_無人機_SKYEYE_Q4",
   "title": "SKYEYE Q4 ｜ 四旋翼空拍無人機 互動圖鑑",
@@ -697,7 +697,7 @@
  },
  {
   "no": "059",
-  "file": "vehicles/059_太空梭_OV-1.html",
+  "file": "vehicles/059_OV_1.html",
   "group": "四十八",
   "cn": "015_太空梭_OV-1",
   "title": "軌道機 OV-1 ｜ 太空梭互動 3D 圖鑑",
@@ -709,7 +709,7 @@
  },
  {
   "no": "060",
-  "file": "vehicles/060_月球車_LUNA_ROVER_LR-6.html",
+  "file": "vehicles/060_LUNA_ROVER_LR_6.html",
   "group": "四十八",
   "cn": "016_月球車_LUNA_ROVER_LR-6",
   "title": "LUNA ROVER LR-6 ｜ 六輪月球車互動圖鑑",
@@ -721,7 +721,7 @@
  },
  {
   "no": "061",
-  "file": "vehicles/061_噴射背包_火隼_JP-2.html",
+  "file": "vehicles/061_JP_2.html",
   "group": "四十八",
   "cn": "017_噴射背包_火隼_JP-2",
   "title": "火隼 JP-2 · 個人噴射背包互動圖鑑（原創虛構）",
@@ -733,7 +733,7 @@
  },
  {
   "no": "062",
-  "file": "vehicles/062_地鐵_METRO_M8.html",
+  "file": "vehicles/062_METRO_M8.html",
   "group": "四十八",
   "cn": "018_地鐵_METRO_M8",
   "title": "METRO M8 ｜ 捷運電聯車互動圖鑑",
@@ -745,7 +745,7 @@
  },
  {
   "no": "063",
-  "file": "vehicles/063_路面電車_TRAM_T3.html",
+  "file": "vehicles/063_TRAM_T3.html",
   "group": "四十八",
   "cn": "019_路面電車_TRAM_T3",
   "title": "TRAM T3 ｜ 原創路面電車互動圖鑑",
@@ -757,7 +757,7 @@
  },
  {
   "no": "064",
-  "file": "vehicles/064_登山纜車_ALPINE_C2.html",
+  "file": "vehicles/064_ALPINE_C2.html",
   "group": "四十八",
   "cn": "020_登山纜車_ALPINE_C2",
   "title": "ALPINE C2 ｜ 登山纜車車廂互動 3D 圖鑑",
@@ -769,7 +769,7 @@
  },
  {
   "no": "065",
-  "file": "vehicles/065_單軌列車_MONO_S5.html",
+  "file": "vehicles/065_MONO_S5.html",
   "group": "四十八",
   "cn": "021_單軌列車_MONO_S5",
   "title": "MONO S5 ｜ 跨座式單軌列車互動 3D 圖鑑",
@@ -781,7 +781,7 @@
  },
  {
   "no": "066",
-  "file": "vehicles/066_礦車_MINECART_MC-1.html",
+  "file": "vehicles/066_MINECART_MC_1.html",
   "group": "四十八",
   "cn": "022_礦車_MINECART_MC-1",
   "title": "MINECART MC-1 礦車 ｜ 原創虛構互動 3D 圖鑑",
@@ -793,7 +793,7 @@
  },
  {
   "no": "067",
-  "file": "vehicles/067_推土機_BULLDOZER_D9.html",
+  "file": "vehicles/067_BULLDOZER_D9.html",
   "group": "四十八",
   "cn": "023_推土機_BULLDOZER_D9",
   "title": "BULLDOZER D9 ｜ 履帶推土機互動圖鑑",
@@ -805,7 +805,7 @@
  },
  {
   "no": "068",
-  "file": "vehicles/068_壓路機_ROLLER_R6.html",
+  "file": "vehicles/068_ROLLER_R6.html",
   "group": "四十八",
   "cn": "024_壓路機_ROLLER_R6",
   "title": "ROLLER R6 ｜ 原創虛構震動壓路機 3D 圖鑑",
@@ -817,7 +817,7 @@
  },
  {
   "no": "069",
-  "file": "vehicles/069_鏟裝機_SKIDLOADER_S7.html",
+  "file": "vehicles/069_SKIDLOADER_S7.html",
   "group": "四十八",
   "cn": "025_鏟裝機_SKIDLOADER_S7",
   "title": "SKIDLOADER S7 ｜ 輪式鏟裝機 3D 圖鑑",
@@ -829,7 +829,7 @@
  },
  {
   "no": "070",
-  "file": "vehicles/070_混凝土泵車_PUMP_P52.html",
+  "file": "vehicles/070_PUMP_P52.html",
   "group": "四十八",
   "cn": "026_混凝土泵車_PUMP_P52",
   "title": "PUMP P52 ｜ 混凝土泵車互動圖鑑",
@@ -841,7 +841,7 @@
  },
  {
   "no": "071",
-  "file": "vehicles/071_高空作業車_LIFTPRO_S12.html",
+  "file": "vehicles/071_LIFTPRO_S12.html",
   "group": "四十八",
   "cn": "027_高空作業車_LIFTPRO_S12",
   "title": "LIFTPRO S12 ｜ 剪叉式高空作業平台互動圖鑑",
@@ -853,7 +853,7 @@
  },
  {
   "no": "072",
-  "file": "vehicles/072_拖吊車_TOWER_T5.html",
+  "file": "vehicles/072_TOWER_T5.html",
   "group": "四十八",
   "cn": "028_拖吊車_TOWER_T5",
   "title": "TOWER T5 ｜ 原創拖吊車互動 3D 圖鑑",
@@ -865,7 +865,7 @@
  },
  {
   "no": "073",
-  "file": "vehicles/073_油罐車_TANKER_F8.html",
+  "file": "vehicles/073_TANKER_F8.html",
   "group": "四十八",
   "cn": "029_油罐車_TANKER_F8",
   "title": "TANKER F8 ｜ 原創油罐車互動 3D 圖鑑",
@@ -877,7 +877,7 @@
  },
  {
   "no": "074",
-  "file": "vehicles/074_灑水車_SPRINKLER_W3.html",
+  "file": "vehicles/074_AQUALIS_SPRINKLER_W3.html",
   "group": "四十八",
   "cn": "030_灑水車_SPRINKLER_W3",
   "title": "AQUALIS SPRINKLER W3｜灑水車 3D 互動圖鑑",
@@ -889,7 +889,7 @@
  },
  {
   "no": "075",
-  "file": "vehicles/075_掃街車_SWEEPER_V4.html",
+  "file": "vehicles/075_SWEEPER_V4.html",
   "group": "四十八",
   "cn": "031_掃街車_SWEEPER_V4",
   "title": "SWEEPER V4 ｜ 道路掃街車互動 3D 圖鑑（原創虛構）",
@@ -901,7 +901,7 @@
  },
  {
   "no": "076",
-  "file": "vehicles/076_資源回收車_HOVAN_RECYCLE_R2.html",
+  "file": "vehicles/076_HOVAN_RECYCLE_R2.html",
   "group": "四十八",
   "cn": "032_資源回收車_HOVAN_RECYCLE_R2",
   "title": "HOVAN RECYCLE R2 ｜ 資源回收車互動圖鑑",
@@ -913,7 +913,7 @@
  },
  {
   "no": "077",
-  "file": "vehicles/077_聯合收割機_HARVESTER_H8.html",
+  "file": "vehicles/077_HARVESTER_H8.html",
   "group": "四十八",
   "cn": "033_聯合收割機_HARVESTER_H8",
   "title": "HARVESTER H8 ｜ 原創虛構聯合收割機 3D 圖鑑",
@@ -925,7 +925,7 @@
  },
  {
   "no": "078",
-  "file": "vehicles/078_插秧機_RICE_PLANT_P4.html",
+  "file": "vehicles/078_RICE_PLANT_P4.html",
   "group": "四十八",
   "cn": "034_插秧機_RICE_PLANT_P4",
   "title": "RICE PLANT P4 ｜ 乘坐式插秧機 互動 3D 圖鑑（原創虛構）",
@@ -937,7 +937,7 @@
  },
  {
   "no": "079",
-  "file": "vehicles/079_農用噴藥車_SPRAYER_A6.html",
+  "file": "vehicles/079_SPRAYER_A6.html",
   "group": "四十八",
   "cn": "035_農用噴藥車_SPRAYER_A6",
   "title": "SPRAYER A6 ｜ 自走式農用噴藥車 互動圖鑑",
@@ -949,7 +949,7 @@
  },
  {
   "no": "080",
-  "file": "vehicles/080_林業集材車_TIMBER_T4.html",
+  "file": "vehicles/080_TIMBER_T4.html",
   "group": "四十八",
   "cn": "036_林業集材車_TIMBER_T4",
   "title": "TIMBER T4 ｜ 輪式林業集材車 互動圖鑑",
@@ -961,7 +961,7 @@
  },
  {
   "no": "081",
-  "file": "vehicles/081_雪地履帶車_SNOWCAT_S3.html",
+  "file": "vehicles/081_SNOWCAT_S3.html",
   "group": "四十八",
   "cn": "037_雪地履帶車_SNOWCAT_S3",
   "title": "SNOWCAT S3 ｜ 雪地履帶車互動圖鑑",
@@ -973,7 +973,7 @@
  },
  {
   "no": "082",
-  "file": "vehicles/082_除雪車_SNOWPLOW_P7.html",
+  "file": "vehicles/082_SNOWPLOW_P7.html",
   "group": "四十八",
   "cn": "038_除雪車_SNOWPLOW_P7",
   "title": "SNOWPLOW P7 ｜ 大型除雪車互動 3D 圖鑑（原創虛構）",
@@ -985,7 +985,7 @@
  },
  {
   "no": "083",
-  "file": "vehicles/083_全地形車_荒隼_A4.html",
+  "file": "vehicles/083_A4.html",
   "group": "四十八",
   "cn": "039_全地形車_荒隼_A4",
   "title": "荒隼 A4 全地形車 ｜ 原創虛構互動 3D 圖鑑",
@@ -997,7 +997,7 @@
  },
  {
   "no": "084",
-  "file": "vehicles/084_高爾夫球車_VERDA_G2.html",
+  "file": "vehicles/084_VERDA_G2.html",
   "group": "四十八",
   "cn": "040_高爾夫球車_VERDA_G2",
   "title": "VERDA G2 ｜ 電動高爾夫球車互動圖鑑",
@@ -1009,7 +1009,7 @@
  },
  {
   "no": "085",
-  "file": "vehicles/085_電動代步車_VOLTA_M3.html",
+  "file": "vehicles/085_VOLTA_M3.html",
   "group": "四十八",
   "cn": "041_電動代步車_VOLTA_M3",
   "title": "VOLTA M3 ｜ 四輪電動代步車互動圖鑑",
@@ -1021,7 +1021,7 @@
  },
  {
   "no": "086",
-  "file": "vehicles/086_配送機器人_PARCELO_D6.html",
+  "file": "vehicles/086_PARCELO_D6.html",
   "group": "四十八",
   "cn": "042_配送機器人_PARCELO_D6",
   "title": "PARCELO D6 ｜ 六輪配送機器人互動圖鑑（原創虛構）",
@@ -1033,7 +1033,7 @@
  },
  {
   "no": "087",
-  "file": "vehicles/087_機場行李牽引車_TUG_T3.html",
+  "file": "vehicles/087_TUG_T3.html",
   "group": "四十八",
   "cn": "043_機場行李牽引車_TUG_T3",
   "title": "TUG T3 ｜ 機場行李牽引車互動 3D 圖鑑（原創虛構）",
@@ -1045,7 +1045,7 @@
  },
  {
   "no": "088",
-  "file": "vehicles/088_機場擺渡車_APRON_B10.html",
+  "file": "vehicles/088_APRON_B10.html",
   "group": "四十八",
   "cn": "044_機場擺渡車_APRON_B10",
   "title": "APRON B10 ｜ 機場航廈擺渡車互動 3D 圖鑑",
@@ -1057,7 +1057,7 @@
  },
  {
   "no": "089",
-  "file": "vehicles/089_岸橋貨櫃起重機_QUAY_Q65.html",
+  "file": "vehicles/089_QUAY_Q65.html",
   "group": "四十八",
   "cn": "045_岸橋貨櫃起重機_QUAY_Q65",
   "title": "QUAY Q65 ｜ 岸橋貨櫃起重機互動圖鑑",
@@ -1069,7 +1069,7 @@
  },
  {
   "no": "090",
-  "file": "vehicles/090_塔式起重機_TOWER_T80.html",
+  "file": "vehicles/090_TOWER_T80.html",
   "group": "四十八",
   "cn": "046_塔式起重機_TOWER_T80",
   "title": "TOWER T80 ｜ 塔式起重機互動 3D 圖鑑",
@@ -1081,7 +1081,7 @@
  },
  {
   "no": "091",
-  "file": "vehicles/091_海上鑽油平台_DRILLER_D4.html",
+  "file": "vehicles/091_DRILLER_D4.html",
   "group": "四十八",
   "cn": "047_海上鑽油平台_DRILLER_D4",
   "title": "DRILLER D4 ｜ 半潛式鑽井平台 互動圖鑑",
@@ -1093,7 +1093,7 @@
  },
  {
   "no": "092",
-  "file": "vehicles/092_登陸艇_LANDER_L5.html",
+  "file": "vehicles/092_LANDER_L5.html",
   "group": "四十八",
   "cn": "048_登陸艇_LANDER_L5",
   "title": "LANDER L5 ｜ 氣墊登陸艇互動圖鑑",
