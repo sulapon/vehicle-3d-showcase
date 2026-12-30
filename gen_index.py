@@ -1,12 +1,13 @@
 import json,pathlib
 d=json.load(open('items.json'))
-order=['全部','水上','空中與太空','軌道','工程機械','農林與雪地','一般與服務車輛']
-icon={'水上':'🚢','空中與太空':'✈️','軌道':'🚆','工程機械':'🏗️','農林與雪地':'🌾','一般與服務車輛':'🚚'}
+order=['全部','特斯拉','水上','空中與太空','軌道','工程機械','農林與雪地','一般與服務車輛']
+icon={'特斯拉':'⚡','水上':'🚢','空中與太空':'✈️','軌道':'🚆','工程機械':'🏗️','農林與雪地':'🌾','一般與服務車輛':'🚚'}
+tesla=sum(1 for i in d if i['cat']=='特斯拉')
 cats=[c for c in order if c=='全部' or any(i['cat']==c for i in d)]
 esc=lambda s:s.replace('&','&amp;').replace('<','&lt;')
 cards='\n'.join(f'''<a class="card" href="{i['file']}" data-cat="{i['cat']}" data-k="{esc(i['k'])}">
   <span class="thumb"><img loading="lazy" src="thumbs/{i['no']}.jpg" alt="" onerror="this.parentNode.classList.add('noimg')"><span class="cat">{icon.get(i['cat'],'')} {i['cat']}</span></span>
-  <span class="body"><span class="type">{esc(i['type_zh'])}</span><span class="model">{esc(i['model'])}</span><span class="foot"><span class="no">#{i['no']}</span><span class="kb">{i['kb']} KB</span></span></span>
+  <span class="body"><span class="type">{esc(i['type_zh'])}</span><span class="model">{esc(i['model'])}</span><span class="foot"><span class="no">#{i['no']}</span><span class="kb">{str(i['kb'])+' KB' if i['kb'] else '九車合集'}</span></span></span>
 </a>''' for i in d)
 chips=''.join(f'<button class="chip{" on" if c=="全部" else ""}" data-c="{c}">{icon.get(c,"")} {c}<span class="n">{len(d) if c=="全部" else sum(1 for x in d if x["cat"]==c)}</span></button>' for c in cats)
 html=f'''<!DOCTYPE html>
@@ -74,7 +75,7 @@ footer a{{color:var(--acc);text-decoration:none}}
 <section class="hero">
   <div class="kicker">3D VEHICLE ATLAS</div>
   <h1>載具 <span>3D 圖鑑</span></h1>
-  <div class="sub">共 {len(d)} 台原創虛構載具（虛構品牌／型號／規格，非真實車廠）。點任一台即載入該台互動 3D 圖鑑（單台約 0.8 MB），可離線開啟。</div>
+  <div class="sub">共 {len(d)} 台：原創虛構載具 {len(d)-tesla} 台 ＋ 特斯拉 {tesla} 台（特斯拉位於九車合集單頁）。點任一台即載入該台互動 3D 圖鑑（單台約 0.8 MB），可離線開啟。</div>
   <div class="stats">
     <div class="stat"><b>{len(d)}</b>台載具</div>
     <div class="stat"><b>{len(cats)-1}</b>大分類</div>
@@ -88,10 +89,6 @@ footer a{{color:var(--acc);text-decoration:none}}
   <div class="chips">{chips}</div>
 </div></div>
 <main>
-  <a class="featured" href="https://sulapon.github.io/tesla-model-x-six-seat-showcase/" target="_blank" rel="noopener">
-    <span class="ftext"><span class="fk">真實車款 · 另站</span><span class="ft">Tesla Model X 六座 3D 互動圖鑑</span><span class="fd">特斯拉系列（Model X／Y／3／S／Cybertruck 等九車合集）已移到獨立網站 → sulapon.github.io/tesla-model-x-six-seat-showcase</span></span>
-    <span class="fgo">前往 →</span>
-  </a>
   <p id="cnt"></p>
   <div class="grid" id="g">
 {cards}
@@ -100,7 +97,7 @@ footer a{{color:var(--acc);text-decoration:none}}
 </main>
 <footer>
   點卡片進入該載具圖鑑，瀏覽器「上一頁」回到這裡。原始碼：<a href="https://github.com/sulapon/vehicle-3d-showcase">github.com/sulapon/vehicle-3d-showcase</a><br>
-  全部為原創虛構載具，由 workbuddy-ai/deepseek-v4.1-flash 子代理生成，經離線 Chrome 實測（0 錯誤、0 外部請求）。特斯拉系列請見上方另站連結。
+  原創虛構載具由 workbuddy-ai/deepseek-v4.1-flash 子代理生成，經離線 Chrome 實測（0 錯誤、0 外部請求）；特斯拉九車合集為真實車款 3D 圖鑑。
 </footer>
 <script>
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],chips=[...document.querySelectorAll('.chip')],e=document.getElementById('e'),cnt=document.getElementById('cnt');

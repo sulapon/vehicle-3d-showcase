@@ -1102,5 +1102,113 @@
   "type_zh": "氣墊登陸艇",
   "model": "LANDER L5",
   "k": "氣墊登陸艇 lander l5 048_登陸艇_lander_l5 lander l5 ｜ 氣墊登陸艇互動圖鑑"
+ },
+ {
+  "no": "093",
+  "file": "tesla/index.html#modelx",
+  "group": "特斯拉",
+  "cn": "tesla-modelx",
+  "title": "Tesla Model X",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Model X 六座（鷹翼門 SUV）",
+  "model": "Tesla Model X",
+  "k": "model x 六座 鷹翼門 suv 特斯拉 tesla"
+ },
+ {
+  "no": "094",
+  "file": "tesla/index.html#modely",
+  "group": "特斯拉",
+  "cn": "tesla-modely",
+  "title": "Tesla Model Y",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Model Y Juniper（五座 SUV）",
+  "model": "Tesla Model Y",
+  "k": "model y juniper 五座 suv 特斯拉 tesla"
+ },
+ {
+  "no": "095",
+  "file": "tesla/index.html#model3",
+  "group": "特斯拉",
+  "cn": "tesla-model3",
+  "title": "Tesla Model 3",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Model 3 Highland（五座轎車）",
+  "model": "Tesla Model 3",
+  "k": "model 3 highland 五座 轎車 特斯拉 tesla"
+ },
+ {
+  "no": "096",
+  "file": "tesla/index.html#cybertruck",
+  "group": "特斯拉",
+  "cn": "tesla-cybertruck",
+  "title": "Tesla Cybertruck",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Cybertruck（不鏽鋼皮卡）",
+  "model": "Tesla Cybertruck",
+  "k": "cybertruck 皮卡 不鏽鋼 特斯拉 tesla"
+ },
+ {
+  "no": "097",
+  "file": "tesla/index.html#models",
+  "group": "特斯拉",
+  "cn": "tesla-models",
+  "title": "Tesla Model S",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Model S（2025 改款轎跑）",
+  "model": "Tesla Model S",
+  "k": "model s 2025 轎跑 特斯拉 tesla"
+ },
+ {
+  "no": "098",
+  "file": "tesla/index.html#newroadster",
+  "group": "特斯拉",
+  "cn": "tesla-newroadster",
+  "title": "Tesla Roadster",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Roadster 2026（新款電動跑車）",
+  "model": "Tesla Roadster",
+  "k": "roadster 2026 跑車 特斯拉 tesla"
+ },
+ {
+  "no": "099",
+  "file": "tesla/index.html#cybercab",
+  "group": "特斯拉",
+  "cn": "tesla-cybercab",
+  "title": "Tesla Cybercab",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Cybercab（雙座無人計程車）",
+  "model": "Tesla Cybercab",
+  "k": "cybercab 無人車 計程車 特斯拉 tesla"
+ },
+ {
+  "no": "100",
+  "file": "tesla/index.html#semi",
+  "group": "特斯拉",
+  "cn": "tesla-semi",
+  "title": "Tesla Semi",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Semi（電動半掛卡車）",
+  "model": "Tesla Semi",
+  "k": "semi 電動 半掛 卡車 特斯拉 tesla"
+ },
+ {
+  "no": "101",
+  "file": "tesla/index.html#oldroadster",
+  "group": "特斯拉",
+  "cn": "tesla-oldroadster",
+  "title": "Tesla Roadster 2008",
+  "cat": "特斯拉",
+  "kb": 0,
+  "type_zh": "Roadster 初代（2008 電動跑車）",
+  "model": "Tesla Roadster 2008",
+  "k": "roadster 2008 初代 特斯拉 tesla"
  }
 ]
